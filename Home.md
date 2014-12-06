@@ -1,0 +1,27 @@
+# CustomHeadAPI
+
+This plugin provides a simple API that allows you to create a custom player head using a custom texture.
+
+## API
+### CustomHeadApi class
+This is the main plugin class. You can get the instance of this class using the static **getInstance()** (Or any other method that you prefer).
+
+    public class CustomHeadApi extends JavaPlugin {
+      public static CustomHeadApi getInstance();
+      public IHeadCreator getHeadCreator();
+    }
+
+### IHeadCreator class
+This is the main API interface. Use it to create a **ItemStack** that contains 1 custom player head. The head texture is set to the provided **url**. The texture needs to by 32x16 pixels.
+
+**Warning:** Remember that the texture needs to by accessible to the players from the internet.
+
+    public interface IHeadCreator {
+        /**
+         * Create a new item stack that contains a custom 
+         * player head
+         * @param url The texture url (image 32x16pixel)
+         * @return 
+         */
+        ItemStack createItemStack(String url);
+    }
