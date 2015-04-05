@@ -25,3 +25,10 @@ This is the main API interface. Use it to create a **ItemStack** that contains 1
          */
         ItemStack createItemStack(String url);
     }
+
+##Donate
+**Programmer:** "an organism that turns caffeine and pizza into software". 
+
+If you like you can buy me a pizza ;)
+
+[![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?business=SB_Prime%40poczta.onet.pl&cmd=_donations&lc=US&item_name=CustomHeadAPI&bn=PP-DonationsBF%3Abtn_donateCC_LG.gif%3ANonHosted&rm=1&no_shipping=1&currency_code=USD)
