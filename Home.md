@@ -2,6 +2,8 @@
 
 This plugin provides a simple API that allows you to create a custom player head using a custom texture.
 
+# THIS PLUGIN IS CURRENTLY BROKEN AND THERE IS NO WAY TO FIX IT BECAUSE MOJANG ADDED A WHITELIS ARRAY IN AUTHLIB (IN CODE SIC) OF ALLOWED TEXTURE SERVERS.
+
 ## API
 ### CustomHeadApi class
 This is the main plugin class. You can get the instance of this class using the static **getInstance()** (Or any other method that you prefer).
